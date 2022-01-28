@@ -1,2 +1,2 @@
 # [[Home | #Home]] 
-[[Table Of contents ]]
+[[TOC | wiki#table-of-contents]]
