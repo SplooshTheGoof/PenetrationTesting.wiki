@@ -1,2 +1,2 @@
 # Home
-Table Of contents
+Table Of contents | 
