@@ -2,7 +2,7 @@
 ## [Home][home]
 * [Table of Contents][ToC]
 
-## Weekly Reflections
+## Weekly Breakdown
 * [Week 2 Reflection][week2]
 * [week 3 Reflection][week3]
 
