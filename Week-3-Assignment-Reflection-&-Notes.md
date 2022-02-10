@@ -1,3 +1,6 @@
+# [Code for this week][code] 
+
+
 ## Assignment 3.1 - PowerShell and DNS
 For this the most difficult part was iterating through the IP addresses in the range 1-254
 - This was accomplished through the code -1..254 | ForEach-Object {-  Where the outputs of the values 1-254 are piped to a command where for each new value a command will be executed using it
@@ -13,3 +16,5 @@ For this there were a few steps that caused minor issues (mostly me being obtuse
 
 ## Class activity 
 I had no real issues withe this as having a group to run through it with didn't create any issues that no one know the answer to
+
+[code]: https://github.com/SplooshTheGoof/PenetrationTesting/tree/main/Week%203
