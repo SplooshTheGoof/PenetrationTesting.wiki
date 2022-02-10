@@ -4,7 +4,7 @@
 
 ## Weekly Breakdown
 * [Week 2][week2]
-* [week 3][week3]
+* [Week 3][week3]
 
 
 
