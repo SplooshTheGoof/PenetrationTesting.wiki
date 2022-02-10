@@ -1,3 +1,5 @@
+# [Week 2 Code][code]
+
 ## Activity 2.1
 
 #### Difficulties
@@ -17,3 +19,5 @@
 
 #### Difficulties
 - None 
+
+[code]:https://github.com/SplooshTheGoof/PenetrationTesting/tree/main/Week%202
