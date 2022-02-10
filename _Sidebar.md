@@ -1,8 +1,8 @@
 # Navigation
-[Home][home]
-[Table of Contents][ToC]
+## [Home][home]
+* [Table of Contents][ToC]
 
-Week Reflections
+## Weekly Reflections
 * [Week 2 Reflection][week2]
 * [week 3 Reflection][week3]
 
