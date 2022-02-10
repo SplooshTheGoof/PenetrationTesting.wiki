@@ -10,6 +10,6 @@
 
 [home]: https://github.com/SplooshTheGoof/PenetrationTesting/wiki/home
 [ToC]: https://github.com/SplooshTheGoof/PenetrationTesting/wiki#table-of-contents
-[week2]: https://github.com/SplooshTheGoof/PenetrationTesting/wiki/Week-2-Assignment-Reflection-&-Notes
+[week2]: https://github.com/SplooshTheGoof/PenetrationTesting/wiki/Week-2-Assignments-Reflection-&-Notes
 [week3]: https://github.com/SplooshTheGoof/PenetrationTesting/wiki/Week-3-Assignment-Reflection-&-Notes
 
