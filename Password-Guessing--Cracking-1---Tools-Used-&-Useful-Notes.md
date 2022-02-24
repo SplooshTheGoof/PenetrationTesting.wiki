@@ -9,11 +9,11 @@ cewl -d <number> -m <number> -w <output file to write to> <url>
 
 Flag Breakdown:
 
--d: specifies number of pages it can traverse from parent
+-d: specifies number of pages starting from the parent that can be traversed
 
--m: minimum length for words
+-m: minimum length for acquired words 
 
--w: output file instead of stdout
+-w: output file 
 
 ## RSMangler
 
@@ -29,17 +29,17 @@ Flag Breakdown:
 
 --output|-o: output file
 
--m: minimum length in characters
+-m: minimum password length in characters
 
--x: maximum length in characters
+-x: maximum password length in characters
 
--l: make the word lowercase
+-l: make the provided word lowercase
 
--s: Swap the case of the word
+-s: Swap the case of the provided word
 
--e: add "-ed" to the end of the word
+-e: add "-ed" to the end of the provided word
 
--i: add "-ing" to end of word
+-i: add "-ing" to end of provided word
 
 -p: permutate the words
 
